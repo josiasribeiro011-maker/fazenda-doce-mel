@@ -1,0 +1,488 @@
+/* Paleta de Cores Fazenda Doce Mel */
+:root {
+    --cor-mel-primaria: #ffc107;      /* Amarelo Mel (Principal) */
+    --cor-mel-secundaria: #ffeb3b;    /* Amarelo Mais Claro */
+    --cor-destaque: #4a2d04;          /* Marrom Escuro (Destaque/Texto Principal) */
+    --cor-texto-principal: #333;      /* Texto Geral */
+    --cor-fundo-claro: #fffbe6;       /* Fundo Creme */
+    --cor-fundo-neutro: #fff;         /* Branco Puro */
+    --cor-sucesso: #4CAF50;           /* Verde para preços e sucesso */
+}
+
+/* Estilos Gerais do Site */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-fundo-claro);
+    color: var(--cor-texto-principal);
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    color: var(--cor-destaque);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: var(--cor-mel-primaria);
+}
+
+h1, h2, h3, h4 {
+    color: var(--cor-destaque);
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+h2, .intro-text {
+    text-align: center;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: var(--cor-mel-primaria);
+    margin: 20px 0;
+}
+
+/* Estilos do Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--cor-destaque);
+    border-top: 2px solid var(--cor-mel-primaria);
+    margin-top: 20px;
+    color: var(--cor-fundo-neutro);
+}
+
+/* --- ESTILOS DE BOTÕES GERAIS --- */
+.cta-button {
+    display: inline-block;
+    background-color: var(--cor-destaque); 
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 1.1em;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+    background-color: var(--cor-mel-primaria);
+    color: var(--cor-destaque);
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.details-button {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: var(--cor-mel-primaria);
+    color: var(--cor-destaque);
+    border-radius: 4px;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.details-button:hover {
+    background-color: var(--cor-destaque);
+    color: var(--cor-mel-secundaria);
+    text-decoration: none;
+}
+
+
+/* --- ESTILOS DO CABEÇALHO --- */
+
+.header-padrao {
+    background-color: var(--cor-fundo-neutro);
+    padding: 10px 20px;
+    border-bottom: 2px solid var(--cor-mel-primaria);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header-padrao .logo-padrao {
+    max-width: 150px;
+    height: auto;
+    margin: 0; 
+}
+
+.header-padrao nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-button {
+    color: var(--cor-destaque);
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 8px 15px;
+    border: 1px solid var(--cor-mel-primaria);
+    border-radius: 5px;
+    background-color: transparent;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.nav-button:hover {
+    background-color: var(--cor-mel-primaria);
+    color: var(--cor-destaque);
+    text-decoration: none;
+    border-color: var(--cor-mel-secundaria);
+}
+
+.hero-header {
+    background-image: url('../images/banner-mel-fresco.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 450px;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+.hero-header h1 {
+    font-size: 3.5em;
+    margin: 0;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+    color: var(--cor-mel-primaria);
+}
+
+.hero-header p {
+    font-size: 1.4em;
+    margin-top: 15px;
+    max-width: 700px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+
+/* --- ESTILOS DOS PRODUTOS --- */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.product-item {
+    background-color: var(--cor-fundo-neutro);
+    padding: 25px;
+    border: 1px solid var(--cor-mel-secundaria);
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.product-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-item img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.product-item h4 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 1.2em;
+    color: var(--cor-destaque);
+}
+
+.product-item .price strong {
+    color: var(--cor-sucesso);
+    font-size: 1.4em;
+    display: block;
+    margin: 10px 0;
+}
+
+/* --- ESTILOS DE PÁGINAS ESPECÍFICAS (CONTATO E SOBRE) --- */
+
+.intro-text {
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+.diferenciais-lista {
+    list-style: none;
+    padding-left: 0;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.diferenciais-lista li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--cor-fundo-claro);
+    font-size: 1.1em;
+}
+
+.diferenciais-lista i {
+    color: var(--cor-sucesso);
+    margin-right: 10px;
+}
+
+/* Layout da página de Contato */
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.info-block {
+    background-color: var(--cor-fundo-neutro);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.info-block h3 {
+    color: var(--cor-destaque);
+    border-bottom: 2px solid var(--cor-mel-primaria);
+    padding-bottom: 5px;
+    margin-top: 0;
+}
+
+.info-block a {
+    color: var(--cor-destaque);
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 5px;
+    text-decoration: underline;
+}
+
+.info-block .working-hours {
+    list-style: none;
+    padding: 0;
+}
+
+.info-block .working-hours li {
+    padding: 5px 0;
+    border-bottom: 1px dashed var(--cor-mel-secundaria);
+}
+
+
+.contact-options {
+    background-color: var(--cor-fundo-neutro);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.contact-options h3 {
+    margin-top: 0;
+}
+
+.contact-form {
+    padding: 20px;
+    background-color: var(--cor-fundo-neutro);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--cor-destaque);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid var(--cor-mel-primaria);
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.contact-form button {
+    background-color: var(--cor-destaque);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: var(--cor-mel-primaria);
+    color: var(--cor-destaque);
+}
+
+/* Estilos para as redes sociais */
+.social-media {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.social-media a {
+    display: inline-block;
+    margin: 0 15px;
+    font-size: 2em;
+    color: var(--cor-destaque);
+    transition: color 0.3s ease;
+}
+
+.social-media a:hover {
+    color: var(--cor-mel-primaria);
+}
+
+.footer-social-media a {
+    color: var(--cor-fundo-neutro);
+    margin: 0 8px;
+    font-size: 1.2em;
+}
+
+/* Botão Flutuante de Contato Rápido (WhatsApp) */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    font-size: 2em;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 60px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: transform 0.3s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background-color: #128c7e;
+}
+.whatsapp-float i {
+    margin: 0;
+    padding: 0;
+    font-size: 1.3em;
+}
+
+/* --- RESPONSIVIDADE --- */
+
+@media (min-width: 768px) {
+    .contact-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    .contact-container > div,
+    .contact-container > form {
+        width: 48%;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-padrao {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .header-padrao .logo-padrao {
+        margin-bottom: 10px;
+    }
+    
+    .header-padrao nav ul {
+        flex-direction: column;
+        gap: 5px;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .nav-button {
+        display: block;
+        padding: 8px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        line-height: 50px;
+        font-size: 1.8em;
+    }
+    .whatsapp-float i {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 { font-size: 2em; }
+    h2 { font-size: 1.8em; }
+    
+    .hero-header {
+        height: 300px;
+    }
+
+    .product-item {
+        padding: 15px;
+    }
+    
+    .product-item img {
+        width: 150px;
+    }
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Onde o Google pode encontrar seu sitemap
+Sitemap: https://www.fazendadocemel.com.br/sitemap.xml
