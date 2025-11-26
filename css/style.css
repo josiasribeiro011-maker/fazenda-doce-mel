@@ -69,6 +69,18 @@ footer {
     color: var(--cor-fundo-neutro);
 }
 
+/* Estilos para as redes sociais no rodapé (Ícones transparentes/brancos) */
+.footer-social-media a {
+    color: var(--cor-fundo-neutro);
+    margin: 0 8px;
+    font-size: 1.2em;
+    transition: color 0.3s ease;
+}
+.footer-social-media a:hover {
+    color: var(--cor-mel-primaria);
+}
+
+
 /* --- ESTILOS DE BOTÕES GERAIS --- */
 .cta-button {
     display: inline-block;
@@ -380,11 +392,6 @@ footer {
     color: var(--cor-mel-primaria);
 }
 
-.footer-social-media a {
-    color: var(--cor-fundo-neutro);
-    margin: 0 8px;
-    font-size: 1.2em;
-}
 
 /* Botão Flutuante de Contato Rápido (WhatsApp) */
 .whatsapp-float {
